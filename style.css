@@ -1,0 +1,52 @@
+* {
+    font-family: cursive;
+}
+body {
+    background-color: rgb(231, 212, 212);
+    color: black;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+.content {
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 390px;
+    padding: 20px;
+}
+button {
+    transform: scale(1.9);
+    margin: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: white;
+}
+.work {
+    background-color: rgba(226, 68, 68, 0.952);
+}
+.break {
+    background-color: rgba(22, 231, 33, 0.801);
+}
+.start {
+    background-color: rgb(41, 38, 38);
+    border-color: white;
+}
+.btn {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.times {
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+button:hover {
+    transform: scale(2.1);
+}
+#start {
+    display: none;
+}

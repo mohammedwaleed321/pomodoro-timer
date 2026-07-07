@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=i, initial-scale=1.0">
+    <title>pomo timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="text-align: center;">pomo timer</h1>
+    <div class="container">
+        <div class="content">
+            <div class="times">
+                <button class="work" onclick="workTime()">work</button>
+                <button class="break" onclick="breakTime()">break</button>
+            </div>
+            <div class="timer">
+                <h1 style="text-align: center; font-size: xxx-large;margin-top: 100px;"><span id="minutes">00</span>:<span id="seconds">00</span></h1>
+            </div>
+            <div class="btn">
+                <div>
+                    <button class="start" onclick="counting()"  id="start">start</button>
+                </div>
+                <div>
+                    <button class="start" id="reset" onclick="reset()">reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
